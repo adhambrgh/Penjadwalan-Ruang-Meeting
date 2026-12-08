@@ -1,0 +1,11 @@
+{
+  "name": "meeting-room-scheduler",
+  "version": "1.0.0",
+  "description": "Deteksi bentrok & cari jadwal kosong ruang meeting",
+  "type": "module",
+  "main": "src/scheduler.js",
+  "scripts": {
+    "start": "node src/index.js data.json",
+    "test": "node --test"
+  }
+}
